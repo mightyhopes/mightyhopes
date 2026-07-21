@@ -30,7 +30,7 @@
 
 ### 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=mightyhopes&theme=algolia&no-frame=true&row=1&column=6)
+<img src="./assets/trophy-card.svg" alt="GitHub Trophies" width="100%"/>
 
 </div>
 
