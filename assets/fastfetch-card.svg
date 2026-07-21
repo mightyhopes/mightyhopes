@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="407" viewBox="0 0 980 407">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#11121a"/>
+    <stop offset="100%" stop-color="#0a0b10"/>
+  </linearGradient>
+  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="1.1" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+<rect x="1" y="1" width="978" height="405" rx="14" fill="url(#bg)" stroke="#2a2d3a" stroke-width="1.5"/>
+<rect x="1" y="1" width="978" height="40" rx="14" fill="#15161f"/>
+<rect x="1" y="27" width="978" height="14" fill="#15161f"/>
+<line x1="1" y1="41" x2="979" y2="41" stroke="#2a2d3a" stroke-width="1"/>
+<circle cx="26" cy="21" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="21" r="6" fill="#febc2e"/>
+<circle cx="66" cy="21" r="6" fill="#28c840"/>
+<text x="490.0" y="26" font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#8b8fa3" text-anchor="middle">latief@mightyhopes: ~</text>
+<text x="24" y="66" font-family="JetBrains Mono, Consolas, monospace" font-size="14" fill="#33e6c9">$ <tspan fill="#e6e6e6">fastfetch</tspan></text>
+<text x="24" y="96.0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#33e6c9" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠟⠛⠙⠻⠿⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="114.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#3cdccd" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⢻⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="132.8" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#46d2d1" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="151.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#50c8d5" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⡟⠀⠀⠀⠠⠀⠀⠀⠀⠀⠀⠐⠈⠀⠀⠀⠀⢘⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="169.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#5abed9" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣧⠀⠀⠀⠀⠀⠀⠈⠀⠀⠁⠀⠀⠀⠀⠀⠀⢠⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="188.0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#64b4dd" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣆⠀⡠⠀⠀⠐⠤⡡⣨⡐⠄⠀⠀⢀⡀⢠⣾⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="206.39999999999998" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#6eaae1" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣟⡆⣻⡞⢓⠓⣒⣾⣿⡪⡒⠓⠓⣾⡂⣺⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="224.79999999999998" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#77a1e6" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣷⣯⢾⣿⣿⣿⣾⣿⣷⣻⣿⣾⣷⣿⣪⣾⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="243.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#8197ea" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣿⣿⡽⣿⣿⣿⣿⢿⡿⣮⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="261.6" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#8b8dee" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢿⣿⠟⢓⣁⡅⡘⠿⢿⡯⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="280.0" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#9583f2" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡷⡽⣶⡲⠶⠶⣐⡦⢯⢽⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="298.4" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#9f79f6" filter="url(#softGlow)" letter-spacing="0">⣿⣿⣿⣿⣿⣿⣿⠟⢋⣽⣿⣮⠻⠿⠻⡓⣝⢮⡫⡉⠛⠿⣿⣿⣿⣿⣿⣿⣿⣿</text>
+<text x="24" y="316.79999999999995" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#a96ffa" filter="url(#softGlow)" letter-spacing="0">⣿⣿⠿⠟⠋⠁⠀⠀⠀⢻⣿⣿⣿⣯⡷⣽⣾⣫⡯⠁⠀⠀⠀⠉⠛⠿⣿⣿⣿⣿</text>
+<text x="24" y="335.2" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="15" fill="#b366ff" filter="url(#softGlow)" letter-spacing="0">⠟⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⢿⣿⣿⡿⠗⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻</text>
+<text x="352.0" y="100" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Name</tspan><tspan fill="#5b5f73">............: </tspan><tspan fill="#e6e6e6">Latief Naufal Andryanto</tspan></text>
+<text x="352.0" y="119" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Role</tspan><tspan fill="#5b5f73">............: </tspan><tspan fill="#e6e6e6">Informatics Student</tspan></text>
+<text x="352.0" y="138" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">University</tspan><tspan fill="#5b5f73">......: </tspan><tspan fill="#e6e6e6">Universitas Siliwangi</tspan></text>
+<text x="352.0" y="157" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">OS</tspan><tspan fill="#5b5f73">..............: </tspan><tspan fill="#e6e6e6">CachyOS Linux</tspan></text>
+<text x="352.0" y="176" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Desktop</tspan><tspan fill="#5b5f73">.........: </tspan><tspan fill="#e6e6e6">KDE Plasma (Wayland)</tspan></text>
+<text x="352.0" y="195" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Shell</tspan><tspan fill="#5b5f73">...........: </tspan><tspan fill="#e6e6e6">fish</tspan></text>
+<text x="352.0" y="214" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Terminal</tspan><tspan fill="#5b5f73">........: </tspan><tspan fill="#e6e6e6">Ghostty</tspan></text>
+<text x="352.0" y="233" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Editor</tspan><tspan fill="#5b5f73">..........: </tspan><tspan fill="#e6e6e6">VS Code</tspan></text>
+<text x="352.0" y="252" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Languages</tspan><tspan fill="#5b5f73">.......: </tspan><tspan fill="#e6e6e6">PHP, JS, TS, SQL, C++</tspan></text>
+<text x="352.0" y="271" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Frameworks</tspan><tspan fill="#5b5f73">......: </tspan><tspan fill="#e6e6e6">Laravel, Bootstrap, AppsScript</tspan></text>
+<text x="352.0" y="290" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Interests</tspan><tspan fill="#5b5f73">.......: </tspan><tspan fill="#e6e6e6">Backend Dev, Linux, Open Source</tspan></text>
+<text x="352.0" y="309" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">Location</tspan><tspan fill="#5b5f73">........: </tspan><tspan fill="#e6e6e6">Indonesia</tspan></text>
+<text x="352.0" y="328" font-family="JetBrains Mono, Consolas, monospace" font-size="15"><tspan fill="#33e6c9" font-weight="600">GitHub</tspan><tspan fill="#5b5f73">..........: </tspan><tspan fill="#e6e6e6">@mightyhopes</tspan></text>
+</svg>
