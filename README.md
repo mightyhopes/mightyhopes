@@ -28,16 +28,6 @@
 
 <div align="center">
 
-### 🏆 GitHub Trophies
-
-<img src="./assets/trophy-card.svg" alt="GitHub Trophies" width="100%"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
 ### 📫 Contact
 
 [![Email](https://img.shields.io/badge/Email-latiefnaufalandryanto%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:latiefnaufalandryanto@gmail.com)
